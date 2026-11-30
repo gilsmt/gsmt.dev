@@ -20,7 +20,7 @@ import { Line } from "@/components/line";
 import { Monogram } from "@/components/monogram";
 import { PageShell } from "@/components/page-shell";
 import { Signature } from "@/components/signature";
-import { Timezone } from "@/components/timezone";
+import { Timezone, TimezoneSkeleton } from "@/components/timezone";
 import { Today } from "@/components/today";
 import ProfilePicture from "../../public/pfp.jpg";
 
@@ -419,14 +419,7 @@ export default function HomePage() {
                     </div>
                 </Carousel>
             </section>
-            <Suspense
-                fallback={
-                    <section className="container mt-20 grid w-full gap-6 md:grid-cols-2">
-                        <div className="border-border h-24 rounded-xl border" />
-                        <div className="border-border h-24 rounded-xl border" />
-                    </section>
-                }
-            >
+            <Suspense fallback={<TimezoneSkeleton />}>
                 <Timezone />
             </Suspense>
             <footer className="container mt-16 flex flex-row items-center justify-between">

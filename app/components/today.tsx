@@ -1,12 +1,26 @@
 "use client";
 
-import { useLocaleSelector } from "gt-next";
-import { dayjs } from "@/lib/dayjs";
+import { useLocale } from "gt-next";
+import { useMemo } from "react";
+import { useBrowserTime } from "@/components/hooks/use-browser-time";
 
 const Today = () => {
-    const { locale } = useLocaleSelector();
-    dayjs.locale(locale);
-    return dayjs().format("MMMM DD");
+    const locale = useLocale();
+    const month = useMemo(
+        () =>
+            new Intl.DateTimeFormat(locale, { month: "long", timeZone: "UTC" }),
+        [locale]
+    );
+    const date = useBrowserTime((now) =>
+        Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())
+    );
+
+    if (date === null) {
+        return "—";
+    }
+
+    const day = String(new Date(date).getUTCDate()).padStart(2, "0");
+    return `${month.format(date)} ${day}`;
 };
 
 export { Today };
