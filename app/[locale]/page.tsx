@@ -3,6 +3,7 @@ import Link from "gt-next/link";
 import {
     Check,
     Clipboard,
+    ClipboardX,
     Github,
     MapPin,
     TicketsPlane,
@@ -93,13 +94,12 @@ export default function HomePage() {
                         </Link>
                         <CopyToClipboard value="gsmt.dev@gmail.com">
                             <button
-                                aria-label="Copy email"
                                 className="group/btn bg-card absolute right-2 z-10 inline-flex size-5 items-center justify-center rounded-[40%] p-3 group-hover:opacity-75 hover:opacity-100 active:opacity-50"
-                                title="Copy"
                                 type="button"
                             >
-                                <Clipboard className="size-4 transition-all group-data-[copied=true]/btn:opacity-0" />
-                                <Check className="absolute size-4 transition-all group-data-[copied=false]/btn:opacity-0" />
+                                <Clipboard className="size-4 opacity-0 transition-opacity group-data-[copy-status=idle]/btn:opacity-100" />
+                                <Check className="absolute size-4 opacity-0 transition-opacity group-data-[copy-status=copied]/btn:opacity-100" />
+                                <ClipboardX className="absolute size-4 text-red-600 opacity-0 transition-opacity group-data-[copy-status=failed]/btn:opacity-100" />
                                 <span className="sr-only">
                                     <T>Copy email</T>
                                 </span>
