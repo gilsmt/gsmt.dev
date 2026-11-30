@@ -24,21 +24,21 @@ const Clock = ({
     const secondAngle = second * SECOND_HAND_DEG_PER_SECOND;
 
     return (
-        <div className="relative size-6 rounded-full border-2 border-dotted border-gray-600 bg-gray-100 opacity-50">
+        <div className="border-muted-foreground bg-muted relative size-6 rounded-full border-2 border-dotted opacity-50">
             <div
-                className="absolute bottom-1/2 left-1/2 z-30 h-1.5 w-px origin-bottom bg-gray-800"
+                className="bg-foreground absolute bottom-1/2 left-1/2 z-30 h-1.5 w-px origin-bottom"
                 style={{
                     transform: `translateX(-50%) rotate(${hourAngle}deg)`,
                 }}
             />
             <div
-                className="absolute bottom-1/2 left-1/2 z-20 h-2 w-px origin-bottom bg-gray-800"
+                className="bg-foreground absolute bottom-1/2 left-1/2 z-20 h-2 w-px origin-bottom"
                 style={{
                     transform: `translateX(-50%) rotate(${minuteAngle}deg)`,
                 }}
             />
             <div
-                className="absolute bottom-1/2 left-1/2 z-10 h-2 w-px origin-bottom bg-red-500"
+                className="bg-destructive absolute bottom-1/2 left-1/2 z-10 h-2 w-px origin-bottom"
                 style={{
                     transform: `translateX(-50%) rotate(${secondAngle}deg)`,
                 }}

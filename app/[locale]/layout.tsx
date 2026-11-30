@@ -2,6 +2,7 @@ import { cn } from "cn";
 import { GTProvider, useLocale } from "gt-next";
 import type { Metadata, Viewport } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
+import { ThemeProvider } from "next-themes";
 import type { PropsWithChildren } from "react";
 import "@blossom-carousel/react/style.css";
 import "../globals.css";
@@ -32,14 +33,17 @@ export const metadata: Metadata = {
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
-const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
+const serif = Source_Serif_4({
+    subsets: ["latin"],
+    variable: "--font-source-serif",
+});
 
 export const viewport: Viewport = {
     colorScheme: "light dark",
     initialScale: 1,
     themeColor: [
         { color: "#ffffff", media: "(prefers-color-scheme: light)" },
-        { color: "#000000", media: "(prefers-color-scheme: dark)" },
+        { color: "hsl(24 9% 8%)", media: "(prefers-color-scheme: dark)" },
     ],
     viewportFit: "cover",
     width: "device-width",
@@ -49,9 +53,17 @@ export default function LocaleLayout(props: PropsWithChildren) {
     const locale = useLocale();
 
     return (
-        <html dir="ltr" lang={locale}>
+        <html dir="ltr" lang={locale} suppressHydrationWarning>
             <body className={cn("pb-24", inter.className, serif.variable)}>
-                <GTProvider>{props.children}</GTProvider>
+                <ThemeProvider
+                    attribute="class"
+                    defaultTheme="system"
+                    disableTransitionOnChange
+                    enableColorScheme={false}
+                    storageKey="gsmt-system-theme"
+                >
+                    <GTProvider>{props.children}</GTProvider>
+                </ThemeProvider>
             </body>
         </html>
     );

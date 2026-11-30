@@ -99,7 +99,7 @@ export default function HomePage() {
                             >
                                 <Clipboard className="size-4 opacity-0 transition-opacity group-data-[copy-status=idle]/btn:opacity-100" />
                                 <Check className="absolute size-4 opacity-0 transition-opacity group-data-[copy-status=copied]/btn:opacity-100" />
-                                <ClipboardX className="absolute size-4 text-red-600 opacity-0 transition-opacity group-data-[copy-status=failed]/btn:opacity-100" />
+                                <ClipboardX className="text-destructive absolute size-4 opacity-0 transition-opacity group-data-[copy-status=failed]/btn:opacity-100" />
                                 <span className="sr-only">
                                     <T>Copy email</T>
                                 </span>
@@ -125,7 +125,7 @@ export default function HomePage() {
                     >
                         <svg
                             className="mr-2.5 size-4 opacity-50"
-                            fill="#000000"
+                            fill="currentColor"
                             role="img"
                             viewBox="0 0 24 24"
                             xmlns="http://www.w3.org/2000/svg"
@@ -141,7 +141,7 @@ export default function HomePage() {
                 <div className="flex items-center justify-between">
                     <h2 className="text-muted-foreground flex-1 truncate text-xs font-semibold">
                         <T>Today</T>
-                        <span className="ml-3 inline-block font-serif opacity-50">
+                        <span className="ml-3 inline-block font-serif opacity-50 dark:opacity-75">
                             <Suspense fallback={<span>—</span>}>
                                 <Today />
                             </Suspense>

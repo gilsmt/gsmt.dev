@@ -40,7 +40,8 @@ const Carousel = ({ children }: PropsWithChildren) => {
                         aria-label={`Slide ${index + 1}`}
                         className={cn(
                             "bg-card! text-muted-foreground! flex size-7 cursor-pointer items-center justify-center rounded-lg text-xs! font-medium! transition-[padding] select-none",
-                            active && "bg-red-500! px-2! text-white!"
+                            active &&
+                                "bg-red-700! px-2! text-white! dark:bg-red-400! dark:text-stone-950!"
                         )}
                     >
                         {index + 1}
