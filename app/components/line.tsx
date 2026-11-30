@@ -35,7 +35,7 @@ const Line = ({
             }}
             aria-hidden
             className={cn(
-                "bg-muted-foreground pointer-events-none absolute origin-center opacity-40 mix-blend-soft-light select-none",
+                "bg-muted-foreground pointer-events-none absolute origin-center opacity-40 mix-blend-soft-light select-none motion-reduce:hidden",
                 {
                     "overflow-fade-x -inset-x-11 h-px":
                         variant === "horizontal",
