@@ -17,7 +17,7 @@ const Carousel = ({ children }: PropsWithChildren) => {
     return (
         <>
             <BlossomCarousel
-                className="relative -mr-[max(2rem,50vw-16.75rem)] -ml-[max(2rem,50vw-16.75rem)] grid w-[calc(100%+max(4rem,100vw-33.5rem))] snap-x snap-mandatory scroll-pr-[max(2rem,50vw-16.75rem)] scroll-pl-[max(2rem,50vw-16.75rem)] auto-cols-[20rem] grid-flow-col gap-3 scroll-auto pr-[max(2rem,50vw-16.75rem)] pl-[max(2rem,50vw-16.75rem)]"
+                className="relative -mr-[max(2rem,50vw-16.75rem)] -ml-[max(2rem,50vw-16.75rem)] grid w-[calc(100%+max(4rem,100vw-33.5rem))] snap-x snap-mandatory scroll-pr-[max(2rem,50vw-16.75rem)] scroll-pl-[max(2rem,50vw-16.75rem)] auto-cols-[min(20rem,100%)] grid-flow-col gap-3 scroll-auto pr-[max(2rem,50vw-16.75rem)] pl-[max(2rem,50vw-16.75rem)]"
                 id={id}
             >
                 {items.map((child, index) =>
