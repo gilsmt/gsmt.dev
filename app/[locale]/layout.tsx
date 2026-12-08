@@ -14,6 +14,22 @@ export const metadata: Metadata = {
     appleWebApp: { capable: true, statusBarStyle: "default" },
     category: "technology",
     description: "",
+    icons: {
+        icon: [
+            {
+                media: "(prefers-color-scheme: light)",
+                sizes: "32x32",
+                type: "image/png",
+                url: "/icon-dark.png",
+            },
+            {
+                media: "(prefers-color-scheme: dark)",
+                sizes: "32x32",
+                type: "image/png",
+                url: "/icon-light.png",
+            },
+        ],
+    },
     metadataBase: new URL(WEBSITE_URL),
     openGraph: {
         locale: "en_US",
