@@ -17,6 +17,7 @@ import { CopyToClipboard } from "@/components/copy-to-clipboard";
 import { Copyright } from "@/components/copyright";
 import { ExternalLink } from "@/components/external-link";
 import { Header } from "@/components/header";
+import { JustifyText } from "@/components/justify-text";
 import { Line } from "@/components/line";
 import { Monogram } from "@/components/monogram";
 import { PageShell } from "@/components/page-shell";
@@ -83,7 +84,7 @@ export default function HomePage() {
                 <div className="group flex flex-col items-center gap-3 md:flex-row">
                     <div className="relative flex h-fit w-full items-center md:w-fit">
                         <Link
-                            className="flex h-9 w-full items-center justify-center rounded-3xl border bg-transparent pr-11 pl-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
+                            className="flex h-9 w-full items-center justify-center rounded-xl border bg-transparent pr-11 pl-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
                             href="mailto:gsmt.dev+hi@gmail.com"
                             title="Email"
                         >
@@ -107,7 +108,7 @@ export default function HomePage() {
                         </CopyToClipboard>
                     </div>
                     <Link
-                        className="flex h-9 w-full items-center justify-center rounded-3xl border bg-transparent px-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
+                        className="flex h-9 w-full items-center justify-center rounded-xl border bg-transparent px-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
                         href="https://github.com/gilsmt"
                         rel="noreferrer"
                         target="_blank"
@@ -117,7 +118,7 @@ export default function HomePage() {
                         GitHub
                     </Link>
                     <Link
-                        className="flex h-9 w-full items-center justify-center rounded-3xl border bg-transparent px-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
+                        className="flex h-9 w-full items-center justify-center rounded-xl border bg-transparent px-4 text-sm whitespace-nowrap group-hover:opacity-75 hover:opacity-100 active:opacity-50 md:w-fit"
                         href="https://twitter.com/gsmmtt"
                         rel="noreferrer"
                         target="_blank"
@@ -170,16 +171,10 @@ export default function HomePage() {
                 </T>
                 <T>
                     <p className="text-foreground text-sm">
-                        I primarily specialize in web technologies, including:
-                        Web Performance, Accessible Interfaces, Reliable
-                        Systems, Data Viz, and AI Engineering.
-                    </p>
-                </T>
-                <T>
-                    <p className="text-foreground text-sm">
                         Led by curiosity, I take pride in owning critical parts
-                        of a product and pushing it forward. I believe a focus
-                        on fundamentals drives the greatest progress.
+                        of a product, from expansive ideation to meticulous
+                        systems. I believe a focus on fundamentals drives the
+                        greatest progress.
                     </p>
                 </T>
                 <T>
@@ -205,7 +200,7 @@ export default function HomePage() {
                     </p>
                 </T>
                 <Carousel>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             Cache App
                         </h2>
@@ -218,7 +213,7 @@ export default function HomePage() {
                             </ExternalLink>
                         </div>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Created the Cache app, a browser-first
                                 open-source app that brings bookmarks and saved
                                 content from different platforms into one
@@ -228,10 +223,10 @@ export default function HomePage() {
                                 search and filtering fast on the client. A
                                 Postgres-backed sync layer keeps it responsive
                                 with large collections.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             ItemIQ
                         </h2>
@@ -239,7 +234,7 @@ export default function HomePage() {
                             <T>Visit</T>
                         </ExternalLink>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Built the foundations of a platform for Amazon
                                 FBA and FBM sellers, replacing spreadsheet-heavy
                                 catalog workflows with automated profit
@@ -251,10 +246,10 @@ export default function HomePage() {
                                 issue detection. Sellers use it to monitor
                                 thousands of ASINs, catch suppressed Buy Boxes
                                 and miscategorized listings, and save money.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             Infactura
                         </h2>
@@ -262,7 +257,7 @@ export default function HomePage() {
                             <T>Visit</T>
                         </ExternalLink>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 I was a core developer on Infactura, an online
                                 invoicing platform for freelancers and SMEs in
                                 Spain. The focus is compliant electronic
@@ -272,10 +267,10 @@ export default function HomePage() {
                                 invoice templating, recurring billing, payment
                                 links, and tax logic. I put real care into the
                                 UX, typography, and branded documents.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             MinuteDebate
                         </h2>
@@ -288,7 +283,7 @@ export default function HomePage() {
                             </ExternalLink>
                         </div>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Created MinuteDebate, a real-time debating game
                                 where two anonymous players argue a randomly
                                 assigned topic for 60 seconds each while an AI
@@ -297,10 +292,10 @@ export default function HomePage() {
                                 low-latency real-time interactions, and an
                                 LLM-powered evaluation pipeline so players
                                 receive feedback the second each turn ends.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             Conversational Analytics
                         </h2>
@@ -308,30 +303,30 @@ export default function HomePage() {
                             <T>View source</T>
                         </ExternalLink>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Built a tool that imports AI conversation
                                 transcripts and uses Gemini to extract
                                 structured insights and answer predefined
                                 questions. You can explore the results in a chat
                                 scoped to a single transcript or the entire
                                 dataset.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             Accenture 2026 Summer
                         </h2>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Worked with a team to prototype an agentic
                                 CV-parsing and job-matching system, including
                                 LLM orchestration, structured extraction, and
                                 explainable recommendations.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <h2 className="text-muted-foreground text-xs font-medium">
                             gsmt.dev
                         </h2>
@@ -344,17 +339,17 @@ export default function HomePage() {
                             </ExternalLink>
                         </div>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Designed and developed as my portfolio and a
                                 live playground for interaction design,
                                 typography, and performance experiments. I test
                                 animations, layout systems, and component
                                 abstractions here before they make it into real
                                 work.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <T>
                             <h2 className="text-muted-foreground text-xs font-medium">
                                 Developer tools & UI utilities
@@ -375,7 +370,7 @@ export default function HomePage() {
                             </ExternalLink>
                         </div>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Built minimalist power tools, like
                                 cleaning-mode, an Electron utility that
                                 temporarily disables keyboard and touch input so
@@ -383,10 +378,10 @@ export default function HomePage() {
                                 developer libraries like use-selectify, use-gif,
                                 and react-bypass… I care about ergonomic APIs
                                 and small, well-scoped abstractions.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5">
+                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <T>
                             <h2 className="text-muted-foreground text-xs font-medium">
                                 Creative coding & simulations
@@ -407,14 +402,14 @@ export default function HomePage() {
                             </ExternalLink>
                         </div>
                         <T>
-                            <p className="text-foreground text-xs">
+                            <JustifyText className="text-foreground text-xs">
                                 Created a range of creative coding experiments
                                 including Mandelbrot fractal renderers,
                                 chaos-equation visualizers, shaders, and fluid
                                 and particle simulations. These explorations
                                 pushed my understanding of WebGL, canvas,
                                 numerical methods, and browser performance.
-                            </p>
+                            </JustifyText>
                         </T>
                     </div>
                 </Carousel>
