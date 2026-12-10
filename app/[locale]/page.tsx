@@ -327,29 +327,6 @@ export default function HomePage() {
                         </T>
                     </div>
                     <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
-                        <h2 className="text-muted-foreground text-xs font-medium">
-                            gsmt.dev
-                        </h2>
-                        <div className="flex flex-wrap gap-x-4 gap-y-2">
-                            <ExternalLink href="https://gsmt.dev">
-                                <T>Visit</T>
-                            </ExternalLink>
-                            <ExternalLink href="https://github.com/gilsmt/gsmt">
-                                <T>View source</T>
-                            </ExternalLink>
-                        </div>
-                        <T>
-                            <JustifyText className="text-foreground text-xs">
-                                Designed and developed as my portfolio and a
-                                live playground for interaction design,
-                                typography, and performance experiments. I test
-                                animations, layout systems, and component
-                                abstractions here before they make it into real
-                                work.
-                            </JustifyText>
-                        </T>
-                    </div>
-                    <div className="flex h-max min-h-full flex-1 flex-col gap-y-4 p-4 md:p-5 lg:p-6">
                         <T>
                             <h2 className="text-muted-foreground text-xs font-medium">
                                 Developer tools & UI utilities
