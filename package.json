@@ -17,7 +17,7 @@
         "@radix-ui/react-slot": "1.5.3",
         "cn": "0.5.2",
         "copy-to-clipboard": "4.0.2",
-        "fast-justify": "^0.0.1",
+        "fast-justify": "^0.0.6",
         "gt-next": "11.4.26",
         "lucide-react": "0.577.0",
         "motion": "15.0.2",
@@ -34,7 +34,7 @@
         "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "gt": "2.29.0",
-        "postcss": "^8.5.34",
+        "postcss": "^8.5.35",
         "tailwindcss": "4.3.5",
         "typescript": "7.0.2",
         "ultracite": "8.3.2"
